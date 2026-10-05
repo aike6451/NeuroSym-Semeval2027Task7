@@ -1,0 +1,12 @@
+{
+"ar": "ara",
+"de": "ger",
+"en": "eng",
+"es": "spa",
+"fr": "fre",
+"ja": "jpn",
+"zh": "cmn",
+"ru": "rus",
+"hi": "hin",
+"ko": "kor"
+}
