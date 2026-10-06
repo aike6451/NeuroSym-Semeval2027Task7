@@ -21,6 +21,7 @@ CohereLabs/tiny-aya-global
 9. With your HF account, sign the Llama and Tiny Aya access forms here:
 
   https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct
+  
   https://huggingface.co/CohereLabs/tiny-aya-global
 
 # RUNNING MODEL GENERATION:
@@ -28,14 +29,19 @@ CohereLabs/tiny-aya-global
 sbatch /projects/$USER/NeuroSym/CLaS-SemEval-2027-main/scripts/baseline_aya.sh
 sbatch /projects/$USER/NeuroSym/CLaS-SemEval-2027-main/scripts/baseline_llama.sh
   1a. On first run of TinyAya and Llama, this script format will download the models to your directory at /projects/$USER/hugginface
-3. This will output 90 .json files to CLaS-SemEval-2027-main/generations/
+2. This will output 90 .json files to CLaS-SemEval-2027-main/generations/
 
 # EVALUATION:
 1. Once generation finished, run the respective evaluation script:
+
 sbatch /projects/$USER/NeuroSym/CLaS-SemEval-2027-main/scripts/eval_aya.sh
+
 sbatch /projects/$USER/NeuroSym/CLaS-SemEval-2027-main/scripts/eval_llama.sh
+
 2. This will output:
-   -A summary file to folder root as CLaS-SemEval-2027-main/evaluation_model_track.txt.
+   -A summary file to folder root at CLaS-SemEval-2027-main/evaluation_model_track.txt.
    -Actual scores .json to:
+   
       CLaS-SemEval-2027-main/generations/tiny-aya-global/t1/
+   
       CLaS-SemEval-2027-main/generations/Llama-3.1-8B-Instruct/t1/
