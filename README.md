@@ -26,8 +26,11 @@ CohereLabs/tiny-aya-global
 
 # RUNNING MODEL GENERATION:
 1. Once ssh'ed into CURC (fresh, no Conda environments open) run jobs via scripts such as:
+   
 sbatch /projects/$USER/NeuroSym/CLaS-SemEval-2027-main/scripts/baseline_aya.sh
+
 sbatch /projects/$USER/NeuroSym/CLaS-SemEval-2027-main/scripts/baseline_llama.sh
+
   1a. On first run of TinyAya and Llama, this script format will download the models to your directory at /projects/$USER/hugginface
 2. This will output 90 .json files to CLaS-SemEval-2027-main/generations/
 
