@@ -1,0 +1,24 @@
+#!/bin/bash
+#SBATCH --nodes=1
+#SBATCH --ntasks-per-node=1
+#SBATCH --gres=gpu:1
+#SBATCH --mem-per-cpu=4GB
+#SBATCH --cpus-per-task=4
+#SBATCH --time=4:00:00
+#SBATCH --qos=blanca-clearlab2
+#SBATCH --partition=blanca-clearlab2
+#SBATCH --account=blanca-clearlab2
+#SBATCH --output=wals85a_extract_%j.out
+#SBATCH --error=wals85a_extract_%j.err
+
+module purge
+module load anaconda
+conda activate semeval
+export LD_LIBRARY_PATH="$CONDA_PREFIX/lib${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}"
+export HF_HOME=/projects/$USER/huggingface
+
+cd "/projects/$USER/NeuroSym/CLaS-SemEval-2027-main"
+
+python probing/probe_85a_simple.py \
+    --data-dir artifacts/wals_85a \
+    --out artifacts/simple_probe_85a \
