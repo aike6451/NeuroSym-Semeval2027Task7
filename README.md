@@ -1,13 +1,13 @@
 # NeuroSym-Semeval2027Task7
 CSCI7000 Course Project - Semeval 2027 CLaS task Entry
 
-REQUIRED MODELS:
+Required Models:
 meta-llama/Llama-3.1-8B-Instruct
 CohereLabs/tiny-aya-global
 
 --All $USER instances refer to your CU User ID--
 
-# CURC SETUP:
+# CURC Setup:
 1. Clone Github Repo to new path at CURC under: /projects/$USER/
 2. ssh in to CURC, cd to folder location.
 3. Create Python 3.12 Conda environment using: conda create -n semeval python=3.12 -y
@@ -27,8 +27,8 @@ CohereLabs/tiny-aya-global
 
    https://huggingface.co/CohereLabs/tiny-aya-global
 
-# RUNNING MODEL GENERATION:
-1. Once ssh'ed into CURC (fresh, no Conda environments open) run jobs via scripts such as:
+# Running Model Generation:
+1. Once ssh'ed into CURC (fresh, no Conda environments open) run jobs via generation scripts such as:
 
    sbatch /projects/$USER/NeuroSym/CLaS-SemEval-2027-main/scripts/baseline_aya.sh
 
@@ -38,7 +38,7 @@ CohereLabs/tiny-aya-global
 
 2. This will output 90 .json files to CLaS-SemEval-2027-main/generations/
 
-# EVALUATION:
+# Evaluation:
 1. Once generation finished, run the respective evaluation script:
 
    sbatch /projects/$USER/NeuroSym/CLaS-SemEval-2027-main/scripts/eval_aya.sh
