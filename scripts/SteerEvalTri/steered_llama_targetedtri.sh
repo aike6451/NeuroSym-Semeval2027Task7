@@ -32,9 +32,6 @@ python run_steered_targetedtrirev.py \
     --direction-3 artifacts/simple_probe_65a/directions/hi_vs_de.npy \
     --layer 15 \
     --layer-3 19 \
-    --alpha 0.0 \
-    --alpha-2 0.0 \
-    --alpha-3 0.0 \
     --alpha-by-target "ar=0,de=0,en=0,es=0,fr=0,ja=0,zh=0,ru=0,hi=0,ko=0" \
     --alpha-2-by-target "ar=0,de=0,en=0,es=0,fr=0,ja=0,zh=0,ru=0,hi=0,ko=0" \
     --alpha-3-by-target "ar=1.0,de=1.0,en=-9.0,es=3.0,fr=7.0,ja=-3.0,zh=0,ru=3.0,hi=0,ko=-1.0"
