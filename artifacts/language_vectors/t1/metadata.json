@@ -1,0 +1,105 @@
+{
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "track": "t1",
+  "layer": 14,
+  "hf_hidden_state_index": 15,
+  "instruction": "english",
+  "instruction_template": "Respond in {target_language_name}.",
+  "extraction": "final non-padding prompt token",
+  "pooling": "mean paired difference across examples",
+  "hidden_size": 4096,
+  "batch_size": 4,
+  "max_length": 512,
+  "languages": {
+    "ar": {
+      "language_name": "Arabic",
+      "n_examples": 9108,
+      "raw_vector": "ar.npy",
+      "normalized_vector": "ar_normalized.npy",
+      "vector_norm": 4.6053266525268555,
+      "mean_individual_difference_norm": 5.678750991821289,
+      "std_individual_difference_norm": 0.8135887384414673
+    },
+    "de": {
+      "language_name": "German",
+      "n_examples": 9108,
+      "raw_vector": "de.npy",
+      "normalized_vector": "de_normalized.npy",
+      "vector_norm": 4.021190643310547,
+      "mean_individual_difference_norm": 5.1394782066345215,
+      "std_individual_difference_norm": 0.7401155829429626
+    },
+    "en": {
+      "language_name": "English",
+      "n_examples": 9108,
+      "raw_vector": "en.npy",
+      "normalized_vector": "en_normalized.npy",
+      "vector_norm": 3.1797609329223633,
+      "mean_individual_difference_norm": 4.086516857147217,
+      "std_individual_difference_norm": 0.5108489990234375
+    },
+    "es": {
+      "language_name": "Spanish",
+      "n_examples": 9108,
+      "raw_vector": "es.npy",
+      "normalized_vector": "es_normalized.npy",
+      "vector_norm": 4.130258083343506,
+      "mean_individual_difference_norm": 5.217299938201904,
+      "std_individual_difference_norm": 0.7416058778762817
+    },
+    "fr": {
+      "language_name": "French",
+      "n_examples": 9108,
+      "raw_vector": "fr.npy",
+      "normalized_vector": "fr_normalized.npy",
+      "vector_norm": 4.045679569244385,
+      "mean_individual_difference_norm": 5.136606693267822,
+      "std_individual_difference_norm": 0.7238590717315674
+    },
+    "hi": {
+      "language_name": "Hindi",
+      "n_examples": 9108,
+      "raw_vector": "hi.npy",
+      "normalized_vector": "hi_normalized.npy",
+      "vector_norm": 4.127985000610352,
+      "mean_individual_difference_norm": 5.183538913726807,
+      "std_individual_difference_norm": 0.8019406199455261
+    },
+    "ja": {
+      "language_name": "Japanese",
+      "n_examples": 9108,
+      "raw_vector": "ja.npy",
+      "normalized_vector": "ja_normalized.npy",
+      "vector_norm": 4.613657474517822,
+      "mean_individual_difference_norm": 5.671006679534912,
+      "std_individual_difference_norm": 0.8281785249710083
+    },
+    "ko": {
+      "language_name": "Korean",
+      "n_examples": 9108,
+      "raw_vector": "ko.npy",
+      "normalized_vector": "ko_normalized.npy",
+      "vector_norm": 4.470731258392334,
+      "mean_individual_difference_norm": 5.508706092834473,
+      "std_individual_difference_norm": 0.7878105044364929
+    },
+    "ru": {
+      "language_name": "Russian",
+      "n_examples": 9108,
+      "raw_vector": "ru.npy",
+      "normalized_vector": "ru_normalized.npy",
+      "vector_norm": 4.263617038726807,
+      "mean_individual_difference_norm": 5.371470928192139,
+      "std_individual_difference_norm": 0.689513623714447
+    },
+    "zh": {
+      "language_name": "Chinese",
+      "n_examples": 9108,
+      "raw_vector": "zh.npy",
+      "normalized_vector": "zh_normalized.npy",
+      "vector_norm": 4.41789436340332,
+      "mean_individual_difference_norm": 5.541571617126465,
+      "std_individual_difference_norm": 0.7288820147514343
+    }
+  }
+}
