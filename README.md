@@ -19,7 +19,7 @@ CohereLabs/tiny-aya-global
 
    8a. On your HF account go to Access Tokens/+Create New Token, make a token with the "Read" preset. Copy it.
 
-   8b. Add to user setting on CURC. (I need to find out what file this was)
+   8b. Add to user setting on CURC.
 
 9. With your HF account, sign the Llama and Tiny Aya access forms here:
 
